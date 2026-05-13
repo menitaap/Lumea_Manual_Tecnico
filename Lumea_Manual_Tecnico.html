@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LUMEA | Manual Técnico</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+}
+
+body{
+background:#fff8fb;
+color:#5a4b55;
+padding:30px;
+line-height:1.7;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+}
+
+.header{
+background:linear-gradient(135deg,#ffd6e7,#ffeef5);
+padding:50px 35px;
+border-radius:30px;
+text-align:center;
+margin-bottom:35px;
+box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+
+.header h1{
+font-size:3.5rem;
+color:#d96f9a;
+margin-bottom:10px;
+letter-spacing:2px;
+}
+
+.header p{
+color:#7c6671;
+font-size:1.1rem;
+}
+
+.badge{
+display:inline-block;
+margin-top:15px;
+background:#fff;
+color:#c95d89;
+padding:8px 18px;
+border-radius:30px;
+font-size:0.9rem;
+margin-right:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.05);
+}
+
+.section{
+background:#ffffff;
+border-radius:25px;
+padding:30px;
+margin-bottom:25px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+border-left:8px solid #f6b4cf;
+}
+
+.section h2{
+color:#d96f9a;
+margin-bottom:20px;
+font-size:1.8rem;
+}
+
+.section h3{
+color:#bf5d86;
+margin-top:18px;
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+}
+
+ul{
+margin-left:20px;
+margin-top:10px;
+}
+
+li{
+margin-bottom:8px;
+}
+
+.code{
+background:#fff1f7;
+border:1px solid #ffd4e4;
+padding:15px;
+border-radius:15px;
+margin-top:10px;
+overflow-x:auto;
+color:#91526d;
+font-family:monospace;
+}
+
+.footer{
+text-align:center;
+padding:20px;
+color:#9b7a89;
+font-size:0.95rem;
+}
+
+.line{
+width:100%;
+height:4px;
+background:linear-gradient(to right,#ffc4da,#ffe2ee);
+border-radius:10px;
+margin:20px 0;
+}
+
+@media(max-width:768px){
+
+body{
+padding:15px;
+}
+
+.header h1{
+font-size:2.5rem;
+}
+
+.section{
+padding:22px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>LUMEA</h1>
+
+<p>
+Manual técnico de la aplicación móvil
+</p>
+
+<div class="line"></div>
+
+<span class="badge">Android</span>
+<span class="badge">Flutter</span>
+<span class="badge">Bienestar emocional</span>
+
+</div>
+
+<!-- SECCIÓN 1 -->
+<section class="section">
+
+<h2>1. Información del Proyecto</h2>
+
+<p><strong>Nombre de la aplicación:</strong> LUMEA</p>
+<p><strong>Versión:</strong> 1.0</p>
+<p><strong>Plataforma:</strong> Android</p>
+<p><strong>Framework:</strong> Flutter</p>
+<p><strong>Lenguaje:</strong> Dart</p>
+
+<h3>Descripción</h3>
+
+<p>
+LUMEA es una aplicación móvil enfocada en el bienestar emocional de los jóvenes.
+La aplicación permite registrar emociones, visualizar estadísticas básicas
+y acceder a actividades personalizadas para apoyar al usuario en su día a día.
+</p>
+
+</section>
+
+<!-- SECCIÓN 2 -->
+<section class="section">
+
+<h2>2. Requerimientos Mínimos</h2>
+
+<ul>
+<li>Android 8.0 o superior</li>
+<li>3 GB de memoria RAM</li>
+<li>150 MB de espacio libre</li>
+<li>Conexión a internet opcional</li>
+</ul>
+
+<h3>Permisos Utilizados</h3>
+
+<ul>
+<li>Acceso a almacenamiento local</li>
+<li>Acceso a internet</li>
+<li>Notificaciones</li>
+</ul>
+
+</section>
+
+<!-- SECCIÓN 3 -->
+<section class="section">
+
+<h2>3. Estructura del Proyecto</h2>
+
+<div class="code">
+lib/
+
+├── screens
+├── widgets
+├── services
+├── models
+└── main.dart
+</div>
+
+<h3>Organización</h3>
+
+<p>
+El proyecto se encuentra organizado por carpetas para facilitar el desarrollo
+y mantenimiento de la aplicación.
+</p>
+
+<ul>
+<li><strong>screens:</strong> Pantallas principales</li>
+<li><strong>widgets:</strong> Componentes visuales reutilizables</li>
+<li><strong>services:</strong> Funciones y almacenamiento de datos</li>
+<li><strong>models:</strong> Modelos de información de la app</li>
+</ul>
+
+</section>
+
+<!-- SECCIÓN 4 -->
+<section class="section">
+
+<h2>4. Persistencia de Datos</h2>
+
+<p>
+La aplicación almacena información básica del usuario para evitar la pérdida
+de datos al cerrar la aplicación.
+</p>
+
+<h3>Herramientas Utilizadas</h3>
+
+<ul>
+<li><strong>SQLite:</strong> Almacenamiento local de registros emocionales</li>
+<li><strong>Shared Preferences:</strong> Guardado de configuraciones simples</li>
+</ul>
+
+<h3>Funciones Relacionadas</h3>
+
+<ul>
+<li>Registro de emociones</li>
+<li>Historial emocional</li>
+<li>Actividades personalizadas</li>
+<li>Estadísticas básicas</li>
+</ul>
+
+</section>
+
+<!-- SECCIÓN 5 -->
+<section class="section">
+
+<h2>5. Compilación y Ejecución</h2>
+
+<h3>Instalar Dependencias</h3>
+
+<div class="code">
+flutter pub get
+</div>
+
+<h3>Ejecutar Proyecto</h3>
+
+<div class="code">
+flutter run
+</div>
+
+<h3>Generar APK</h3>
+
+<div class="code">
+flutter build apk
+</div>
+
+</section>
+
+<!-- SECCIÓN 6 -->
+<section class="section">
+
+<h2>6. Errores Comunes</h2>
+
+<h3>Error de Dependencias</h3>
+
+<p>
+Verificar que Flutter esté actualizado y reinstalar dependencias.
+</p>
+
+<div class="code">
+flutter clean
+flutter pub get
+</div>
+
+<h3>Error de Compilación</h3>
+
+<p>
+Revisar que el emulador o dispositivo Android se encuentre conectado correctamente.
+</p>
+
+<h3>Error de Ejecución</h3>
+
+<p>
+Comprobar permisos de almacenamiento y conexión a internet.
+</p>
+
+</section>
+
+<!-- SECCIÓN 7 -->
+<section class="section">
+
+<h2>7. Desarrollo del Proyecto</h2>
+
+<h3>Herramientas Utilizadas</h3>
+
+<ul>
+<li>Visual Studio Code</li>
+<li>Android Studio</li>
+<li>Flutter SDK</li>
+<li>GitHub</li>
+</ul>
+
+<h3>Configuración Inicial</h3>
+
+<ul>
+<li>Instalar Flutter</li>
+<li>Configurar Android Studio</li>
+<li>Crear emulador Android</li>
+<li>Ejecutar el proyecto desde VS Code</li>
+</ul>
+
+<h3>Forma de Trabajo</h3>
+
+<p>
+El desarrollo se realizó mediante trabajo colaborativo entre integrantes del equipo,
+organizando tareas de diseño, programación y documentación.
+</p>
+
+</section>
+
+<!-- SECCIÓN 8 -->
+<section class="section">
+
+<h2>8. Herramientas y Lenguajes Complementarios</h2>
+
+<ul>
+<li><strong>Dart</strong> para programación</li>
+<li><strong>Flutter</strong> para desarrollo móvil</li>
+<li><strong>Figma</strong> para diseño de interfaces</li>
+<li><strong>Canva</strong> para recursos visuales</li>
+<li><strong>GitHub</strong> para respaldo del proyecto</li>
+</ul>
+
+</section>
+
+<div class="footer">
+
+<p>
+LUMEA © 2026 | Manual técnico del proyecto
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
